@@ -55,6 +55,7 @@ export const Footer: React.FC = () => {
                 { label: 'Museum Entrance', to: '/' },
                 { label: 'Taxonomic Collections', to: '/collections' },
                 { label: 'All Specimens Catalogue', to: '/specimens' },
+                { label: 'Departmental Inventory', to: '/inventory' },
                 { label: 'About the Museum', to: '/about' },
                 { label: 'Curatorial Contact', to: '/contact' },
               ].map((item) => (

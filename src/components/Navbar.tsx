@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'Collections', to: '/collections' },
   { label: 'All Specimens', to: '/specimens' },
+  { label: 'Inventory', to: '/inventory' },
   { label: 'About Museum', to: '/about' },
   { label: 'Contact', to: '/contact' },
 ];

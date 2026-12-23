@@ -7,6 +7,7 @@ import { AllSpecimensPage } from './pages/AllSpecimensPage';
 import { SpecimenDetailPage } from './pages/SpecimenDetailPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
+import { InventoryPage } from './pages/InventoryPage';
 
 export function App() {
   return (
@@ -23,6 +24,7 @@ export function App() {
               />
               <Route path="/specimens" element={<AllSpecimensPage />} />
               <Route path="/specimens/:slug" element={<SpecimenDetailPage />} />
+              <Route path="/inventory" element={<InventoryPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="*" element={<HomePage />} />
