@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #21170f;
+    color: #f6ecd4;
+    font-family: 'Lora', Georgia, serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #21170f;
+    background-image:
+      radial-gradient(ellipse at 50% 0%, rgba(101, 67, 43, 0.22) 0%, transparent 65%),
+      repeating-linear-gradient(
+        90deg,
+        rgba(255, 215, 160, 0.012) 0px,
+        rgba(255, 215, 160, 0.012) 1px,
+        transparent 1px,
+        transparent 7px
+      );
+  }
+
+  :focus-visible {
+    outline: 2px solid #d4a65c;
+    outline-offset: 2px;
+  }
+}
+
+/* Deep museum gallery background */
+.gallery-surface {
+  background-color: #21170f;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(212, 166, 92, 0.08) 0%, transparent 60%),
+    repeating-linear-gradient(
+      91deg,
+      rgba(255, 220, 175, 0.014) 0px,
+      rgba(255, 220, 175, 0.014) 1px,
+      transparent 1px,
+      transparent 6px
+    ),
+    linear-gradient(180deg, #251910 0%, #21170f 55%, #1a100a 100%);
+}
+
+/* Deep dark mahogany surface */
+.wood-surface {
+  background-color: #1a100a;
+  background-image:
+    repeating-linear-gradient(
+      91deg,
+      rgba(255, 210, 155, 0.018) 0px,
+      rgba(255, 210, 155, 0.018) 1px,
+      transparent 1px,
+      transparent 5px
+    ),
+    radial-gradient(ellipse at 50% 0%, rgba(67, 38, 25, 0.55) 0%, transparent 72%),
+    linear-gradient(180deg, #2a1810 0%, #1a100a 100%);
+}
+
+/* Rich carved mahogany cabinet moulding */
+.mahogany-frame {
+  background-color: #432619;
+  background-image:
+    repeating-linear-gradient(
+      92deg,
+      rgba(0, 0, 0, 0.16) 0px,
+      rgba(0, 0, 0, 0.16) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      178deg,
+      rgba(255, 212, 160, 0.03) 0px,
+      rgba(255, 212, 160, 0.03) 2px,
+      transparent 2px,
+      transparent 9px
+    ),
+    linear-gradient(145deg, #523020 0%, #432619 46%, #2e1910 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(212, 166, 92, 0.35),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.65),
+    inset 2px 0 6px rgba(0, 0, 0, 0.4),
+    inset -2px 0 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Antique double-line brass frame */
+.brass-double-frame {
+  border: 1px solid #b18b4f;
+  outline: 1px solid rgba(177, 139, 79, 0.45);
+  outline-offset: -4px;
+}
+
+/* Aged cream parchment plate */
+.parchment-surface {
+  background-color: #ead8b3;
+  background-image:
+    radial-gradient(ellipse at 25% 15%, rgba(246, 236, 212, 0.62) 0%, transparent 58%),
+    radial-gradient(ellipse at 85% 92%, rgba(101, 67, 43, 0.18) 0%, transparent 56%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(57, 39, 24, 0.02) 0px,
+      rgba(57, 39, 24, 0.02) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  color: #392718;
+}
+
+/* Engraved antique brass nameplate */
+.brass-plate {
+  background: linear-gradient(
+    180deg,
+    #e2c07b 0%,
+    #c69e58 32%,
+    #b18b4f 68%,
+    #826330 100%
+  );
+  color: #1c120a;
+  border: 1px solid #ecd39c;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 247, 214, 0.72),
+    inset 0 -1px 2px rgba(42, 26, 10, 0.5),
+    0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+/* Antique brass divider line */
+.brass-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(177, 139, 79, 0.5) 18%,
+    #d4a65c 50%,
+    rgba(177, 139, 79, 0.5) 82%,
+    transparent 100%
+  );
+}
+
+/* Overhead brass lamp spotlight cone */
+.spotlight-cone {
+  background: radial-gradient(
+    ellipse 72% 85% at 50% 0%,
+    rgba(212, 166, 92, 0.44) 0%,
+    rgba(212, 166, 92, 0.16) 42%,
+    transparent 78%
+  );
+}
+
+/* Subtle diagonal glass sheen sweep */
+.cabinet-glass-sheen {
+  background: linear-gradient(
+    118deg,
+    transparent 20%,
+    rgba(255, 242, 210, 0.08) 38%,
+    rgba(255, 248, 226, 0.18) 44%,
+    transparent 56%
+  );
+}
+
+/* Floating ambient dust particles */
+@keyframes dustFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.85);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.65;
+  }
+  80% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(20px, -78px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.dust-particle {
+  animation-name: dustFloat;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dust-particle {
+    animation: none !important;
+    opacity: 0.2;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #140c07;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #65432b;
+  border: 2px solid #140c07;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b18b4f;
+}
